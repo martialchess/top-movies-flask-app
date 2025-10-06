@@ -1,0 +1,14 @@
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+__pycache__/
+instance/
+.pytest_cache/
+.env
+*.sqlite
+.DS_Store
+*.pyc
+.idea/
+.vscode/
